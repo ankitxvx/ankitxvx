@@ -19,7 +19,7 @@
 ### 🔥 Featured Projects
 * **[market_data_merger](https://github.com/ankitxvx/market_data_merger):** An open-source C++ project designed to parallel-process and merge massive datasets using multi-threading.
 * **[Limit-Order-Book-Feed-Handler](https://github.com/ankitxvx/Limit-Order-Book-Feed-Handler):** A high-performance LOB implementation in C++.
-* **[automated-trading-system](https://github.com/ankitxvx/automated-trading-system):** Algorithmic trading setup and strategy execution.
+ 
 
 ### 📫 Let's Connect!
 * **Email:** ankit99aug@gmail.com
